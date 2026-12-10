@@ -65,7 +65,7 @@ where `f_i` is the forecast value and `a_i` is the actual value.
 ## Usage
 
 ```javascript
-import incrnanmmpe from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@deno/mod.js';
+import incrnanmmpe from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@v0.0.0-deno/mod.js';
 ```
 
 #### incrnanmmpe( window )
@@ -139,7 +139,7 @@ m = accumulator();
 ```javascript
 import uniform from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-uniform@deno/mod.js';
 import bernoulli from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-base-bernoulli@deno/mod.js';
-import incrnanmmpe from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@deno/mod.js';
+import incrnanmmpe from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@v0.0.0-deno/mod.js';
 
 var accumulator;
 var v1;

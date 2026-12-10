@@ -67,7 +67,7 @@ where `f_i` is the forecast value and `a_i` is the actual value.
 To use in Observable,
 
 ```javascript
-incrnanmmpe = require( 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@umd/browser.js' )
+incrnanmmpe = require( 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@v0.0.0-umd/browser.js' )
 ```
 
 To vendor stdlib functionality and avoid installing dependency trees for Node.js, you can use the UMD server build:
@@ -79,7 +79,7 @@ var incrnanmmpe = require( 'path/to/vendor/umd/stats-incr-nanmmpe/index.js' )
 To include the bundle in a webpage,
 
 ```html
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@umd/browser.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@v0.0.0-umd/browser.js"></script>
 ```
 
 If no recognized module system is present, access bundle contents via the global scope:
@@ -166,7 +166,7 @@ m = accumulator();
 <body>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/random-base-uniform@umd/browser.js"></script>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/random-base-bernoulli@umd/browser.js"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@umd/browser.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-incr-nanmmpe@v0.0.0-umd/browser.js"></script>
 <script type="text/javascript">
 (function () {
 
